@@ -50,7 +50,7 @@ probes.push( [
 		}
 
 		// The test-unit glob is extension-scoped, so every script extension the base lints must
-		// still get the Jest rules, while a Jest snapshot or a JSON fixture must not be linted at all.
+		// still get the Vitest rules, while a test snapshot or a JSON fixture must not be linted at all.
 		for ( const extension of [
 			'js',
 			'jsx',
@@ -66,7 +66,7 @@ probes.push( [
 					`tests/fixtures/node-config/probe.test.${ extension }`
 				)
 			);
-			if ( ! config?.rules?.[ 'jest/expect-expect' ] ) {
+			if ( ! config?.rules?.[ 'vitest/expect-expect' ] ) {
 				throw new Error(
 					`probe.test.${ extension } does not get the test-unit rules`
 				);

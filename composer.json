@@ -22,8 +22,8 @@
     "phpstan/extension-installer": "^1",
     "phpstan/phpstan-deprecation-rules": "^2",
     "phpstan/phpstan-strict-rules": "^2",
-    "php-stubs/wordpress-stubs": "^7",
-    "johnbillion/wp-compat": "^2 || ^3",
+    "php-stubs/wordpress-stubs": "^7.2",
+    "johnbillion/wp-compat": "^3.1",
     "szepeviktor/phpstan-wordpress": "^2",
     "swissspidy/phpstan-no-private": "^1",
 

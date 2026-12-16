@@ -4,7 +4,7 @@
  * Description: Fixture plugin a site tracks together with its committed vendor/ directory.
  * Version: 1.0.0
  * Requires PHP: 8.5
- * Requires at least: 7.1
+ * Requires at least: 7.2
  *
  * @package A8C\SpecialProjects\Configs\Tests
  */
