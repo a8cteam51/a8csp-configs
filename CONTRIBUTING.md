@@ -29,7 +29,7 @@ Changes to the PHP and WordPress version floors are one sanctioned exception to 
 
 PHPCS fixes an included ruleset's `<config>` values when it loads them. A consuming ruleset's own `<config>` elements therefore cannot override these values, regardless of declaration order. A consumer that is not ready for a raised floor must set its required values with `--runtime-set` in its own PHPCS CLI invocation, typically in its `composer.json` lint script. Only `--runtime-set` has precedence over ruleset-level configuration.
 
-Raising the WordPress floor is a MINOR change: WordPress releases several times a year, the hosts update sites to each release automatically, and the floor only changes what PHPCS reports. Raising the PHP floor is a MAJOR change, because the `php` requirement in `composer.json` stops the package from installing on an older PHP.
+Raising the WordPress floor is a MINOR change: WordPress releases several times a year, and the floor only changes what the checks report. A consumer holds its PHPCS floor with `--runtime-set`, and PHPStan's WordPress rules read the consumer's own `Requires at least` header. Raising the PHP floor is a MAJOR change, because the `php` requirement in `composer.json` stops the package from installing on an older PHP.
 
 ### Tool runtimes
 
