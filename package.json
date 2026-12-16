@@ -42,7 +42,7 @@
   },
   "devDependencies": {
     "@wordpress/e2e-test-utils-playwright": "^3.4.0",
-    "@wordpress/eslint-plugin": "^28.2.0",
+    "@wordpress/eslint-plugin": "^29.0.0",
     "@wordpress/scripts": "^37.3.0",
     "@wordpress/stylelint-config": "^27.3.0"
   }
